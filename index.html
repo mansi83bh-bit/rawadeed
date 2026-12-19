@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الرواديد الحسينيون | صالح الدرازي</title>
+<meta name="description" content="موقع الرواديد الحسينيين: قصائد صالح الدرازي مع اسم الشاعر والتاريخ الفعلي للقصيدة، وتشغيل صوتي داخل الموقع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand"><span class="mark">ح</span><div><strong>الرواديد الحسينيون</strong><small>قصائد تُسمَع… وتاريخها الفعلي وشاعرها</small></div></div>
+    <nav><a href="#reciters">الرواديد</a><a href="#poems">القصائد</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">السلام على الحسين وعلى علي بن الحسين</p>
+    <h1>صالح الدرازي</h1>
+    <p class="lead">مكتبة قصائد الرادود الحسيني صالح الدرازي من يوتيوب، مرتبة بتاريخها الفعلي لا بتاريخ نشر الفيديو، ومع كل قصيدة اسم شاعرها إن ثبت. اضغط أي قصيدة لتشتغل صوتيًا هنا داخل الموقع.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="reciters" class="reciters">
+    <h2>الرواديد</h2>
+    <div class="chips">
+      <button class="chip active" type="button">صالح الدرازي</button>
+      <button class="chip soon" type="button" disabled>رواديد آخرون — قريبًا</button>
+    </div>
+  </section>
+
+  <section class="player-card" id="playerCard" hidden>
+    <div class="player-head">
+      <div><h2 id="nowTitle"></h2><p id="nowMeta"></p></div>
+      <button id="closePlayer" type="button" aria-label="إغلاق المشغّل">✕</button>
+    </div>
+    <div class="frame"><iframe id="yt" title="مشغّل القصيدة" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <p class="note">التشغيل من يوتيوب داخل هذه الصفحة، دون مغادرة الموقع.</p>
+  </section>
+
+  <section id="poems">
+    <div class="tools">
+      <label class="search"><span>بحث</span><input id="q" type="search" placeholder="ابحث بعنوان القصيدة أو الشاعر أو السنة…"></label>
+      <label><span>الترتيب بالتاريخ الفعلي</span>
+        <select id="sort">
+          <option value="desc">الأحدث فعليًا أولًا</option>
+          <option value="asc">الأقدم فعليًا أولًا</option>
+          <option value="title">حسب العنوان</option>
+        </select>
+      </label>
+      <label><span>الشاعر</span><select id="poet"><option value="">كل الشعراء</option></select></label>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>لا توجد قصائد مطابقة لبحثك.</p>
+  </section>
+
+  <section class="about">
+    <h2>عن التواريخ والشعراء</h2>
+    <p>التاريخ المعروض هو التاريخ الفعلي للقصيدة: ليلة الإلقاء أو المناسبة أو سنة الإصدار الأصلي بالهجري، لا تاريخ رفع الفيديو على يوتيوب. واسم الشاعر يُضاف فقط عند التحقق منه من وصف الفيديو أو مصدر موثوق، وإلا بقي مكانه فارغًا حتى لا ننسب قصيدة لغير صاحبها.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">الرواديد الحسينيون — بدأنا بصالح الدرازي، وتُضاف قصائد ورواديد آخرون تباعًا.</div></footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
