@@ -7,7 +7,7 @@
 <meta name="description" content="موقع الرواديد الحسينيين: قصائد صالح الدرازي مع اسم الشاعر والتاريخ الفعلي للقصيدة، وتشغيل صوتي داخل الموقع.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="top">
@@ -55,10 +55,13 @@
         </select>
       </label>
       <label><span>الشاعر</span><select id="poet"><option value="">كل الشعراء</option></select></label>
+      <label><span>السنة الهجرية</span><select id="year"><option value="">كل السنوات</option></select></label>
+      <label><span>النوع</span><select id="kind"><option value="">الكل</option><option value="قصيدة">قصائد</option><option value="مقطع قصير">مقاطع قصيرة</option></select></label>
     </div>
     <p class="count" id="count"></p>
     <div class="grid" id="grid"></div>
     <p class="empty" id="empty" hidden>لا توجد قصائد مطابقة لبحثك.</p>
+    <button id="more" class="more" type="button" hidden>عرض المزيد من القصائد</button>
   </section>
 
   <section class="about">
@@ -68,6 +71,6 @@
 </main>
 
 <footer><div class="wrap">الرواديد الحسينيون — بدأنا بصالح الدرازي، وتُضاف قصائد ورواديد آخرون تباعًا.</div></footer>
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
